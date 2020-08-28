@@ -1,0 +1,1 @@
+Welcome to the Marketplace wiki. This guide will teach you how to submit addons, as well as guidelines etc and other information.
