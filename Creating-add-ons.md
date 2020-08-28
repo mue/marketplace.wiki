@@ -84,3 +84,6 @@ If you want to find out the available settings, open dev tools on Mue, go to loc
 **Themes**
 
 We're currently researching ways of how to safely implement this, so for now theme submission is disabled.
+
+
+After you've created your add-on, save it like this: "crunchyroll_hime.json" (for if your pack was called Crunchyroll Hime)
